@@ -531,3 +531,14 @@
   531  nano cicd.yml
   532  whoami > Me.txt
   533  history > History.txt
+  534  nano History.txt
+  535  git add --all
+  536  git commit -m "Q1 History+Me"
+  537  git push
+  538  mkdir .github/workflows/
+  539  git pull
+  540  ls
+  541  mkdir workflows
+  542  mv cicd.yml workflows
+  543  git add --all
+  544  history > History.txt
