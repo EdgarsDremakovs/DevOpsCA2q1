@@ -507,7 +507,7 @@
   507  dir
   508  git clone git@github.com:pearse1104/devopsCA2q1
   509  dir
-  510* cd devopsCA2q
+  510  cd devopsCA2q1
   511  ls
   512  mv cicd.yml ..
   513  ls
@@ -542,3 +542,83 @@
   542  mv cicd.yml workflows
   543  git add --all
   544  history > History.txt
+  545  git add --all
+  546  git commit -m "workflow"
+  547  git push
+  548  cd ..
+  549  ls
+  550  cd DevOpsCA2q2
+  551  ls
+  552  cd ..
+  553  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  554  git clone git@github.com:EdgarsDremakovs/DevopsCA2q2.git
+  555  rm DevOpsCA2q2
+  556  ls
+  557  cd DevopsCA2q2
+  558  git clone git@github.com:pearse1104/DevOpsCA2q2.git
+  559  ls
+  560  mv DevOpsCA2q2
+  561  cd DevOpsCA2q2
+  562  ls
+  563  mv bash-ci.yml ..
+  564  mv hello.sh ..
+  565  mv index.html ..
+  566  cd ..
+  567  ls
+  568  rm DevOpsCA2q2
+  569  nano bash.ci.yml
+  570  nano bash-ci.yml
+  571  cd ..
+  572  dir
+  573  cd DevOpsCA2q1
+  574  dir
+  575  cd workflows
+  576  dir
+  577  nano cicd.yml
+  578  cd ..
+  579  cd DevOpsCA2q2
+  580  nano cicd.yml
+  581  nano bash-ci.yml
+  582  nano cicd.yml
+  583  nano cicd.ymlcd workflow
+  584  cd workflow
+  585  ls
+  586  cd workflows
+  587  nano cicd.yml
+  588  cd ..
+  589  cd DevOpsCA2q2
+  590  ls
+  591  cd ..
+  592  ls
+  593  devopsCa2q2
+  594  cd devopsCa2q2
+  595  ls
+  596  dir
+  597  cd DevopsCA2q2
+  598  dir
+  599  nano bash-ci.yml
+  600  cd ..
+  601  cd DevOpsCA2q1
+  602  ls
+  603  cd workflows
+  604  ls
+  605  nano cicd.yml
+  606  cd ..
+  607  cd DevopsCA2q2
+  608  ls
+  609  dir
+  610  cd devops
+  611  dir
+  612  cd CA2
+  613  dir
+  614  cd DevOpsCA2q1
+  615  ls
+  616  cd workflows
+  617  ls
+  618  nano cicd.yml
+  619  cd ..
+  620  git add -all
+  621  git add --all
+  622  git commit -m "yml change"
+  623  git push
+  624  history > History.txt
